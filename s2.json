@@ -1,0 +1,65 @@
+{
+    "car_type": "New vehicle",
+    "car_name": "Volkswagen ID.3 Pro Match",
+    "sub_title": "ID.3 PA Pro Match 59kWh 204 PS 1-Speed Automatic 5 Door",
+    "capacity": null,
+    "delers": {
+        "name": "Parkway Volkswagen (Kettering)",
+        "phone": "01536 321600",
+        "address": "Venture ParkNN15 6XYKettering"
+    },
+    "fule": "Electric",
+    "color": "Scale Silver Metallic Black",
+    "images": [
+        "https://media.volkswagen.com/Vilma/V/E12/2026/Front_Right/653e3c2d00dd4639453d14793ab92dd58c3a7b264ea0d87b61e35705629111ba.png?width=1920",
+        "https://media.volkswagen.com/Vilma/V/E12/2026/Interior_Cockpit_Dashboard_Driver/8e7403bdbac4242d6456815733a7b4b0611709ca05aa76301724c7db56d5e03c.png?width=1920",
+        "https://media.volkswagen.com/Vilma/V/E12/2026/Back_Left/2aa018fca5178c07f77d6f7a61ef19c20a9954cb25c5432b85b74b6e828202f2.png?width=1920",
+        "https://media.volkswagen.com/Vilma/V/E12/2026/Front_Center/209489cbefa6c27c4cfeef30f32e57e7c46da78be54ced657f2dde0eab62a376.png?width=1920",
+        "https://media.volkswagen.com/Vilma/V/E12/2026/Side_Left/27f9b22c5dbbe6d30ffa093aba83683de561cde131cb892c69a87b65f2b25785.png?width=1920",
+        "https://media.volkswagen.com/Vilma/V/E12/2026/Side_Right/da40c3be52a6c1cd8bfd8fd9ad0940735c49dc9e28513519e367d0aa9c73fc11.png?width=1920",
+        "https://media.volkswagen.com/Vilma/V/E12/2026/Interior_Side/114c28b8d35dd65b462e49d2b4a8105c6c5c3b395062db7ea962758c8465280c.png?width=1920",
+        "https://media.volkswagen.com/Vilma/V/E12/2026/Back_Right/7d2547ab3d4d814dddb6c4407951f919ba075cea790bac6eec80ffbc5b18e848.png?width=1920",
+        "https://media.volkswagen.com/Vilma/V/E12/2026/Front_Left/aa77fe8c1f37ed386f977a51a7181bda98728403cdace38be567e20bcaf7ba86.png?width=1920"
+    ],
+    "price": 35160,
+    "price_unit": "GBP",
+    "vehicle_data": {
+        "engine": "Electric|170kW",
+        "model_year": "2026",
+        "drive_type": "Rear-wheel drive",
+        "gear_type": "Automatic",
+        "noise_level": "64 dB(A)"
+    },
+    "equipment": [
+        {
+            "Standard equipment": {
+                "Interior equipment": "`Air Care Climatronic' (2-zone) air\u00a0 conditioning system,Dynamic road sign display,'Play and Pause' brake and accelerator pedals,Heat-insulating glass windscreen,Rear tinted glass from B-pillar backwards, approx. 65% tinted,Auto-dimming rear view mirror,Armrests for both front seats,Sun visors with illuminated vanity mirrors,Bi-colour concept, Silver exterior roof trim and rear pillar, styling pack,Electric auxiliary air heater",
+                "Exterior equipment": "Exterior mirrors, convex on the left and aspherical on the right,Exterior mirror housings,Remote electrically foldable door mirrors, puddle lights and reverse activated passenger's door mirror,Park assistance plus with front and rear parking sensors,Matrix LED headlights with automatic headlight control, poor weather light and entry lighting,LED rear tail lights with dynamic turn signal",
+                "Wheels/tyres": "Alloy wheels \"East Derry\" 18\" Black diamond-turned surface,Tyres 215/55 R18,Tyre pressure loss indicator,tyreLabelsLink",
+                "Steering wheels": "Leather-wrapped multi-function steering wheel, heated, with touch control",
+                "Seats": "Seat trim covers in `Taia` cloth,Driver's and front passenger's seat height adjustment,Rear seat bench unsplit, backrest split folding with centre armrest,Heated front seats",
+                "Infotainment": "Preparation for We Connect and We Connect Plus,Natural voice control,Digital radio reception (DAB),2 USB-C ports in the front, 2 USB-C charging sockets on the centre console in rear, charging capacity up to 45 W,Navigation system \"Discover Pro\",Radio \"Ready 2 Discover\" Infotainment system with 12.9\" display,Speakers in front,Wireless App-Connect,Wireless smartphone charger",
+                "Technology and safety": "10 colour ambient lighting,Advanced driver attention & drowsiness monitor,Rear view camera,Predictive speed limiter,'e-call' Emergency call service,Ambient lighting, exterior illuminated styling elements in door handle recesses and front grille,Welcome light,Driving profile selection,Isofix child seat preparation, easy-fit (for two outer rear seats, and front passenger seat), compatible with I-size,Oncoming vehicle braking when turning including swerve support,Keyless entry and starting,Driver and front passenger airbag with front passenger airbag deactivation,Curtain and side airbags in front with\u00a0centre airbag,Lane Assist,Proactive passenger protection system in  combination with Front Assist,Advanced dynamic light assist for LED Matrix headlights,Front Assist - Autonomous emergency\u00a0 braking\u00a0with pedestrian and cyclist monitoring,Rain sensor,Adaptive cruise control (ACC),Single-tone horn",
+                "other": "Alloy wheels 18\" 'East Derry` Black,Comfort package,Exterior Pack,Driver Assistance Pack,ID.3 Special Edition"
+            }
+        }
+    ],
+    "finance": {
+        "disclaimer.product": "With Solutions Personal Contract Plan. 18s+. Subject to status. Excludes ID.3 Pro S Essential and Fire & Ice trims. Available on stock vehicles only. Ordered by 04 May 2026 from participating Retailers. Indemnities may be required. Subject to changes in vehicle or equipment prices. Offer may be varied or withdrawn at any time. Freepost Volkswagen Financial Services.",
+        "disclaimer.calculation": "*With Solutions PCP. Ordered by 04/05/2026. T&Cs apply. Indemnities may be required. VW Financial Services.",
+        "Rate": "329.07",
+        "Duration": "48",
+        "Mileage": "10,000",
+        "DownPayment": "5,274.00",
+        "DEPCONT": "4,500.00",
+        "TD": "9,774.00",
+        "INV": "35,160.00",
+        "GFV": "12,033.90",
+        "OTPFEE": "10.00",
+        "TAP": "37,284.19",
+        "NetCreditAmount": "25,386.00",
+        "XSM": "9.89",
+        "APR": "2.9",
+        "AER": "2.85"
+    }
+}
